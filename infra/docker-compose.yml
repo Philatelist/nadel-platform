@@ -71,7 +71,7 @@ services:
 
   # Fake Telegram Bot API for local development and e2e (see infra/README.md). No real network access.
   fake-telegram:
-    image: node:22.12.0-alpine3.21
+    image: node:25.2.1-alpine3.21
     command: ['node', '/app/server.mjs']
     environment:
       PORT: 8091
@@ -87,7 +87,7 @@ services:
 
   # Fake Web Push service for local development and e2e (see infra/README.md). No real network access.
   fake-push:
-    image: node:22.12.0-alpine3.21
+    image: node:25.2.1-alpine3.21
     command: ['node', '/app/server.mjs']
     environment:
       PORT: 8092
